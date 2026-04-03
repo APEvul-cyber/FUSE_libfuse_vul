@@ -81,3 +81,7 @@ static void lo_create(fuse_req_t req, fuse_ino_t parent, const char *name,
 ```
 
 A more nuanced approach would check the caller's UID from `fuse_req_ctx(req)` and only strip the bits for non-root callers, but unconditional stripping is the safer default for an example program.
+
+---
+
+**Full PoC and scripts**: [GitHub Repository](https://github.com/APEvul-cyber/FUSE_libfuse_vul/tree/main/CREATE_mode_response)

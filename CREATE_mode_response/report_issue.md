@@ -55,3 +55,7 @@ fd = openat(lo_fd(req, parent), name,
 ```
 
 As the reference implementation that many FUSE daemons are modeled on, adding this sanitization would help prevent the same issue from being replicated in downstream projects.
+
+---
+
+**Full PoC and scripts**: [GitHub Repository](https://github.com/APEvul-cyber/FUSE_libfuse_vul/tree/main/CREATE_mode_response)
